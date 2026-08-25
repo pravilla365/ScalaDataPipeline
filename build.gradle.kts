@@ -37,6 +37,9 @@ dependencies {
     implementation("org.postgresql:postgresql:42.6.0")
     implementation("redis.clients:jedis:4.4.3")
 
+    // PostgreSQL
+    implementation("org.postgresql:postgresql:42.7.3")
+
     // Utilities
     implementation("commons-io:commons-io:2.11.0")
     implementation("commons-codec:commons-codec:1.15")
