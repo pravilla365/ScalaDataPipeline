@@ -5,8 +5,6 @@ import java.io.{File, FileWriter, BufferedWriter}
 import java.sql.{Connection, DriverManager, Statement}
 import java.util.Random
 import scala.io.Source
-import org.springframework.ldap.core.LdapTemplate
-import org.springframework.ldap.core.DirContextOperations
 
 class MetadataService {
 
