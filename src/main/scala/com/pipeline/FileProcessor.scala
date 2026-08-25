@@ -18,9 +18,10 @@ class FileProcessor {
     val process = Runtime.getRuntime.exec(s"sh -c '$userCommand'")
     val reader = new BufferedReader(new InputStreamReader(process.getInputStream))
     val output = new StringBuilder
-    var line: String = _
-    while ({ line = reader.readLine(); line != null }) {
+    var line = reader.readLine()
+    while (line != null) {
       output.append(line).append("\n")
+      line = reader.readLine()
     }
     output.toString()
   }

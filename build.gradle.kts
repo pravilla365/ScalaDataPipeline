@@ -19,7 +19,6 @@ dependencies {
 
     // XML processing
     implementation("com.fasterxml.jackson.dataformat:jackson-dataformat-xml:2.16.1")
-    implementation("org.xml.sax:sax-core:2.0.1")
 
     // LDAP
     implementation("org.springframework.ldap:spring-ldap-core:3.1.1")
@@ -33,15 +32,6 @@ dependencies {
 
 tasks.named<JavaCompile>("compileJava") {
     enabled = false
-}
-
-tasks {
-    compileScala {
-        scalaCompileOptions.apply {
-            isDeprecationWarnings = true
-            isUncheckedWarnings = true
-        }
-    }
 }
 
 java.sourceCompatibility = JavaVersion.VERSION_21
